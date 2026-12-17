@@ -1,0 +1,37 @@
+{
+  "date": "20261118",
+  "folder": "20261118",
+  "root": "XBRL/20261118/",
+  "items": [
+    {
+      "ticker": "3490",
+      "company": "アズ企画設計",
+      "title": "株式分割、株式分割に伴う定款の一部変更、配当予想の修正および株主優待制度の拡充に関するお知らせ",
+      "time": "17:00",
+      "file_id": "091220261118582808",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261118582808.zip",
+      "github_path": "XBRL/20261118/3490_アズ企画設計_株式分割、株式分割に伴う定款の一部変更、配当予想の修正および株主優待制度の拡充に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "1383",
+      "company": "ベルグアース",
+      "title": "通期連結業績予想の修正に関するお知らせ",
+      "time": "16:40",
+      "file_id": "091220261118582888",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261118582888.zip",
+      "github_path": "XBRL/20261118/1383_ベルグアース_通期連結業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3687",
+      "company": "フィックスターズ",
+      "title": "（訂正・数値データ訂正）「2026年9月期 決算短信〔日本基準〕（連結）」の一部訂正について",
+      "time": "16:30",
+      "file_id": "081220261118582860",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261118582860.zip",
+      "github_path": "XBRL/20261118/3687_フィックスターズ_（訂正・数値データ訂正）「2026年9月期 決算短信〔日本基準〕（連結）」の一部訂正について__XBRL.zip",
+      "status": "uploaded"
+    }
+  ]
+}
