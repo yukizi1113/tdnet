@@ -1,0 +1,87 @@
+{
+  "date": "20261126",
+  "folder": "20261126",
+  "root": "XBRL/20261126/",
+  "items": [
+    {
+      "ticker": "9418",
+      "company": "Ｕ－ＮＥＸＴ",
+      "title": "（訂正・数値データ訂正）「2026年８月期 決算短信［日本基準］（連結）」の一部訂正について",
+      "time": "16:00",
+      "file_id": "081220261126586474",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261126586474.zip",
+      "github_path": "XBRL/20261126/9418_U－NEXT_（訂正・数値データ訂正）「2026年8月期 決算短信［日本基準］（連結）」の一部訂正について__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "1407",
+      "company": "ウエストＨＤ",
+      "title": "(訂正・数値データ訂正)「2026年８月期決算短信〔日本基準〕（連結）」の一部訂正について",
+      "time": "15:30",
+      "file_id": "081220261125586320",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261125586320.zip",
+      "github_path": "XBRL/20261126/1407_ウエストHD_(訂正・数値データ訂正)「2026年8月期決算短信〔日本基準〕（連結）」の一部訂正について__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "2590",
+      "company": "ＤｙＤｏ",
+      "title": "2027年1月期 第3四半期決算短信〔日本基準〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261126586465",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261126586465.zip",
+      "github_path": "XBRL/20261126/2590_DyDo_2027年1月期 第3四半期決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "4450",
+      "company": "Ｇ－ＰＳＯＬ",
+      "title": "2026年12月期通期連結業績予想の上方修正に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261125585696",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261125585696.zip",
+      "github_path": "XBRL/20261126/4450_G－PSOL_2026年12月期通期連結業績予想の上方修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "4881",
+      "company": "Ｇ－ファンペップ",
+      "title": "業績予想の公表に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261126586691",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261126586691.zip",
+      "github_path": "XBRL/20261126/4881_G－ファンペップ_業績予想の公表に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "7590",
+      "company": "タカショー",
+      "title": "2027年１月期 第３四半期決算短信〔日本基準〕(連結)",
+      "time": "15:30",
+      "file_id": "081220261125586323",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261125586323.zip",
+      "github_path": "XBRL/20261126/7590_タカショー_2027年1月期 第3四半期決算短信〔日本基準〕(連結)__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9306",
+      "company": "東陽倉",
+      "title": "特別利益（投資有価証券売却益）の計上及び業績予想の修正に関するお知らせ",
+      "time": "15:00",
+      "file_id": "091220261125586311",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261125586311.zip",
+      "github_path": "XBRL/20261126/9306_東陽倉_特別利益（投資有価証券売却益）の計上及び業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9601",
+      "company": "松竹",
+      "title": "通期業績予想（連結・個別）の修正に関するお知らせ",
+      "time": "14:00",
+      "file_id": "091220261119583698",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261119583698.zip",
+      "github_path": "XBRL/20261126/9601_松竹_通期業績予想（連結・個別）の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    }
+  ]
+}
