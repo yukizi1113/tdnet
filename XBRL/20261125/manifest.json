@@ -1,0 +1,97 @@
+{
+  "date": "20261125",
+  "folder": "20261125",
+  "root": "XBRL/20261125/",
+  "items": [
+    {
+      "ticker": "559A",
+      "company": "梅乃宿酒造",
+      "title": "2027年６月期 第１四半期決算短信〔日本基準〕（非連結）（公認会計士等による期中レビューの完了）",
+      "time": "16:00",
+      "file_id": "081220261125586062",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261125586062.zip",
+      "github_path": "XBRL/20261125/559A_梅乃宿酒造_2027年6月期 第1四半期決算短信〔日本基準〕（非連結）（公認会計士等による期中レビューの完了）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "2391",
+      "company": "プラネット",
+      "title": "2027年７月期第１四半期決算短信〔日本基準〕(非連結)",
+      "time": "15:40",
+      "file_id": "081220261124584965",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261124584965.zip",
+      "github_path": "XBRL/20261125/2391_プラネット_2027年7月期第1四半期決算短信〔日本基準〕(非連結)__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3839",
+      "company": "ＯＤＫ",
+      "title": "業績予想の修正に関するお知らせ",
+      "time": "15:40",
+      "file_id": "091220261125585652",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261125585652.zip",
+      "github_path": "XBRL/20261125/3839_ODK_業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "2157",
+      "company": "コシダカＨＤ",
+      "title": "（訂正・数値データ訂正）「2026年８月期 決算短信〔日本基準〕（連結）」の一部訂正について",
+      "time": "15:30",
+      "file_id": "081220261124585316",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261124585316.zip",
+      "github_path": "XBRL/20261125/2157_コシダカHD_（訂正・数値データ訂正）「2026年8月期 決算短信〔日本基準〕（連結）」の一部訂正について__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3678",
+      "company": "メディアドゥ",
+      "title": "配当予想の上方修正（特別配当）に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261125585700",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261125585700.zip",
+      "github_path": "XBRL/20261125/3678_メディアドゥ_配当予想の上方修正（特別配当）に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "7554",
+      "company": "幸楽苑",
+      "title": "（訂正・数値データ訂正）「2027年３月期 第１四半期決算短信〔日本基準〕（非連結）」の一部訂正について",
+      "time": "15:30",
+      "file_id": "081220261124585276",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261124585276.zip",
+      "github_path": "XBRL/20261125/7554_幸楽苑_（訂正・数値データ訂正）「2027年3月期 第1四半期決算短信〔日本基準〕（非連結）」の一部訂正について__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "2501",
+      "company": "サッポロビール",
+      "title": "2026年12月期第３四半期決算短信〔ＩＦＲＳ〕（連結）（開示事項の追加及び公認会計士等による期中レビューの完了）",
+      "time": "15:00",
+      "file_id": "081220261125585756",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261125585756.zip",
+      "github_path": "XBRL/20261125/2501_サッポロビール_2026年12月期第3四半期決算短信〔IFRS〕（連結）（開示事項の追加及び公認会計士等による期中レビューの完了）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "4012",
+      "company": "アクシス",
+      "title": "配当予想の修正に関するお知らせ",
+      "time": "12:00",
+      "file_id": "091220261124584785",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261124584785.zip",
+      "github_path": "XBRL/20261125/4012_アクシス_配当予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3454",
+      "company": "ファーストブラザーズ",
+      "title": "配当方針の変更（DOE基準引き上げ）、配当予想の修正（特別配当の実施）及び株主優待制度の変更に関するお知らせ",
+      "time": "11:35",
+      "file_id": "091220261125585751",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261125585751.zip",
+      "github_path": "XBRL/20261125/3454_ファーストブラザーズ_配当方針の変更（DOE基準引き上げ）、配当予想の修正（特別配当の実施）及び株主優待制度の変更に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    }
+  ]
+}
