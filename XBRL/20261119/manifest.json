@@ -1,0 +1,147 @@
+{
+  "date": "20261119",
+  "folder": "20261119",
+  "root": "XBRL/20261119/",
+  "items": [
+    {
+      "ticker": "8127",
+      "company": "ヤマトインター",
+      "title": "（訂正）「2026年8月期 決算短信〔日本基準〕（連結）」の一部訂正について",
+      "time": "18:00",
+      "file_id": "081220261119583646",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261119583646.zip",
+      "github_path": "XBRL/20261119/8127_ヤマトインター_（訂正）「2026年8月期 決算短信〔日本基準〕（連結）」の一部訂正について__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "8766",
+      "company": "東京海上",
+      "title": "2027年3月期 第2四半期（中間期）決算短信〔ＩＦＲＳ〕（連結）",
+      "time": "16:30",
+      "file_id": "081220261118583013",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261118583013.zip",
+      "github_path": "XBRL/20261119/8766_東京海上_2027年3月期 第2四半期（中間期）決算短信〔IFRS〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "8803",
+      "company": "平和不",
+      "title": "通期業績予想の修正に関するお知らせ",
+      "time": "16:20",
+      "file_id": "091220261119583455",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261119583455.zip",
+      "github_path": "XBRL/20261119/8803_平和不_通期業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "8725",
+      "company": "ＭＳ＆ＡＤ",
+      "title": "2027年３月期 第２四半期（中間期）決算短信〔ＩＦＲＳ〕（連結）",
+      "time": "16:00",
+      "file_id": "081220261113580268",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261113580268.zip",
+      "github_path": "XBRL/20261119/8725_MS＆AD_2027年3月期 第2四半期（中間期）決算短信〔IFRS〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "2914",
+      "company": "ＪＴ",
+      "title": "通期連結業績予想及び配当予想の修正に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261119583442",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261119583442.zip",
+      "github_path": "XBRL/20261119/2914_JT_通期連結業績予想及び配当予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "8630",
+      "company": "ＳＯＭＰＯＨＤ",
+      "title": "2027年3月期第2四半期（中間期）決算短信〔ＩＦＲＳ〕(連結)",
+      "time": "15:30",
+      "file_id": "081220261118582741",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261118582741.zip",
+      "github_path": "XBRL/20261119/8630_SOMPOHD_2027年3月期第2四半期（中間期）決算短信〔IFRS〕(連結)__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "8908",
+      "company": "毎日コムネット",
+      "title": "業績予想の修正に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261118582654",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261118582654.zip",
+      "github_path": "XBRL/20261119/8908_毎日コムネット_業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9837",
+      "company": "モリト",
+      "title": "2026年11月期 期末配当予想の修正（増配）に関するお知らせ",
+      "time": "14:30",
+      "file_id": "091220261119583420",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261119583420.zip",
+      "github_path": "XBRL/20261119/9837_モリト_2026年11月期 期末配当予想の修正（増配）に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3719",
+      "company": "ＡＩストーム",
+      "title": "（訂正・数値データ訂正）令和８年12月期 第２四半期（中間期）決算短信〔日本基準〕（連結）」の一部訂正について",
+      "time": "08:30",
+      "file_id": "081220261118583043",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261118583043.zip",
+      "github_path": "XBRL/20261119/3719_AIストーム_（訂正・数値データ訂正）令和8年12月期 第2四半期（中間期）決算短信〔日本基準〕（連結）」の一部訂正について__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3719",
+      "company": "ＡＩストーム",
+      "title": "（訂正・数値データ訂正）令和８年12月期 第３四半期決算短信〔日本基準〕（連結）」の一部訂正について",
+      "time": "08:30",
+      "file_id": "081220261118583049",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261118583049.zip",
+      "github_path": "XBRL/20261119/3719_AIストーム_（訂正・数値データ訂正）令和8年12月期 第3四半期決算短信〔日本基準〕（連結）」の一部訂正について__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3719",
+      "company": "ＡＩストーム",
+      "title": "（数値データ訂正）令和６年12月期 第３四半期決算短信〔日本基準〕（非連結）",
+      "time": "08:30",
+      "file_id": "081220261112577355",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261112577355.zip",
+      "github_path": "XBRL/20261119/3719_AIストーム_（数値データ訂正）令和6年12月期 第3四半期決算短信〔日本基準〕（非連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3719",
+      "company": "ＡＩストーム",
+      "title": "（数値データ訂正）令和７年12月期 第１四半期決算短信〔日本基準〕（非連結）",
+      "time": "08:30",
+      "file_id": "081220261112577360",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261112577360.zip",
+      "github_path": "XBRL/20261119/3719_AIストーム_（数値データ訂正）令和7年12月期 第1四半期決算短信〔日本基準〕（非連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3719",
+      "company": "ＡＩストーム",
+      "title": "（数値データ訂正）令和７年12月期 第３四半期決算短信〔日本基準〕（非連結）",
+      "time": "08:30",
+      "file_id": "081220261112577361",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261112577361.zip",
+      "github_path": "XBRL/20261119/3719_AIストーム_（数値データ訂正）令和7年12月期 第3四半期決算短信〔日本基準〕（非連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3719",
+      "company": "ＡＩストーム",
+      "title": "（数値データ訂正）令和７年12月期 決算短信〔日本基準〕（非連結）",
+      "time": "08:30",
+      "file_id": "081220261112577367",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261112577367.zip",
+      "github_path": "XBRL/20261119/3719_AIストーム_（数値データ訂正）令和7年12月期 決算短信〔日本基準〕（非連結）__XBRL.zip",
+      "status": "uploaded"
+    }
+  ]
+}
