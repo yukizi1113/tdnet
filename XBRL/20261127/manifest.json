@@ -1,0 +1,107 @@
+{
+  "date": "20261127",
+  "folder": "20261127",
+  "root": "XBRL/20261127/",
+  "items": [
+    {
+      "ticker": "3323",
+      "company": "レカム",
+      "title": "（訂正・数値データ訂正） 「2026年９月期 決算短信〔ＩＦＲＳ〕(連結)」の一部変更に関するお知らせ",
+      "time": "17:10",
+      "file_id": "081220261127588019",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261127588019.zip",
+      "github_path": "XBRL/20261127/3323_レカム_（訂正・数値データ訂正） 「2026年9月期 決算短信〔IFRS〕(連結)」の一部変更に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "652A",
+      "company": "Ｇ－トグルＨＤ",
+      "title": "(訂正・数値データ訂正) 「2026年９月期 決算短信〔日本基準〕（連結）」の一部訂正に関するお知らせ",
+      "time": "17:00",
+      "file_id": "081220261127587490",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261127587490.zip",
+      "github_path": "XBRL/20261127/652A_G－トグルHD_(訂正・数値データ訂正) 「2026年9月期 決算短信〔日本基準〕（連結）」の一部訂正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3161",
+      "company": "アゼアス",
+      "title": "業績予想の修正に関するお知らせ",
+      "time": "16:00",
+      "file_id": "091220261126586939",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261126586939.zip",
+      "github_path": "XBRL/20261127/3161_アゼアス_業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "4762",
+      "company": "ＸＮＥＴ",
+      "title": "（訂正・数値データ訂正）「2027年３月期 第２四半期（中間期）決算短信〔日本基準〕（非連結）」の一部訂正について",
+      "time": "16:00",
+      "file_id": "081220261125586144",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261125586144.zip",
+      "github_path": "XBRL/20261127/4762_XNET_（訂正・数値データ訂正）「2027年3月期 第2四半期（中間期）決算短信〔日本基準〕（非連結）」の一部訂正について__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "7434",
+      "company": "オータケ",
+      "title": "固定資産の譲渡に伴う特別利益の計上及び通期連結業績予想の修正に関するお知らせ",
+      "time": "16:00",
+      "file_id": "091220261127587757",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261127587757.zip",
+      "github_path": "XBRL/20261127/7434_オータケ_固定資産の譲渡に伴う特別利益の計上及び通期連結業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "7279",
+      "company": "ハイレックス",
+      "title": "通期業績予想の修正に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261127587502",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261127587502.zip",
+      "github_path": "XBRL/20261127/7279_ハイレックス_通期業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9009",
+      "company": "京成",
+      "title": "業績予想の修正及び期末配当予想の修正に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261126587141",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261126587141.zip",
+      "github_path": "XBRL/20261127/9009_京成_業績予想の修正及び期末配当予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9449",
+      "company": "ＧＭＯ",
+      "title": "2026年12月期通期連結業績予想及び2027年12月期連結業績目標に関するお知らせ",
+      "time": "12:00",
+      "file_id": "091220261126586407",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261126586407.zip",
+      "github_path": "XBRL/20261127/9449_GMO_2026年12月期通期連結業績予想及び2027年12月期連結業績目標に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3323",
+      "company": "レカム",
+      "title": "（訂正・数値データ訂正）配当原資、配当支払開始予定日の変更及び 「2026年９月期 決算短信〔ＩＦＲＳ〕(連結)」の一部変更に関するお知らせ",
+      "time": "08:30",
+      "file_id": "081220261125586304",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261125586304.zip",
+      "github_path": "XBRL/20261127/3323_レカム_（訂正・数値データ訂正）配当原資、配当支払開始予定日の変更及び 「2026年9月期 決算短信〔IFRS〕(連結)」の一部変更に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "6276",
+      "company": "シリウスＶ",
+      "title": "2026年12月期 配当予想の修正(復配)に関するお知らせ",
+      "time": "08:00",
+      "file_id": "091220261124584747",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261124584747.zip",
+      "github_path": "XBRL/20261127/6276_シリウスV_2026年12月期 配当予想の修正(復配)に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    }
+  ]
+}
