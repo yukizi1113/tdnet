@@ -1,0 +1,27 @@
+{
+  "date": "20261124",
+  "folder": "20261124",
+  "root": "XBRL/20261124/",
+  "items": [
+    {
+      "ticker": "156A",
+      "company": "Ｇ－マテリアルＧ",
+      "title": "2026年8月期決算短信〔IFRS〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261124585097",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261124585097.zip",
+      "github_path": "XBRL/20261124/156A_G－マテリアルG_2026年8月期決算短信〔IFRS〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "296A",
+      "company": "Ｇ－令和ＡＨ",
+      "title": "通期業績予想及び配当予想の修正(増配)に関するお知らせ",
+      "time": "11:30",
+      "file_id": "091220261120584474",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261120584474.zip",
+      "github_path": "XBRL/20261124/296A_G－令和AH_通期業績予想及び配当予想の修正(増配)に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    }
+  ]
+}
