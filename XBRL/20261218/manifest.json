@@ -1,0 +1,37 @@
+{
+  "date": "20261218",
+  "folder": "20261218",
+  "root": "XBRL/20261218/",
+  "items": [
+    {
+      "ticker": "9982",
+      "company": "タキヒヨー",
+      "title": "業績予想の修正に関するお知らせ",
+      "time": "13:30",
+      "file_id": "091220261112575323",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261112575323.zip",
+      "github_path": "XBRL/20261218/9982_タキヒヨー_業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "6905",
+      "company": "コーセル",
+      "title": "2027年５月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
+      "time": "11:30",
+      "file_id": "081220261217598100",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261217598100.zip",
+      "github_path": "XBRL/20261218/6905_コーセル_2027年5月期 第2四半期（中間期）決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "6905",
+      "company": "コーセル",
+      "title": "第２四半期（中間期）業績予想と実績との差異および通期業績予想の修正に関するお知らせ",
+      "time": "11:30",
+      "file_id": "091220261217598106",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261217598106.zip",
+      "github_path": "XBRL/20261218/6905_コーセル_第2四半期（中間期）業績予想と実績との差異および通期業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    }
+  ]
+}
