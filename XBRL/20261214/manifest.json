@@ -1,0 +1,457 @@
+{
+  "date": "20261214",
+  "folder": "20261214",
+  "root": "XBRL/20261214/",
+  "items": [
+    {
+      "ticker": "7831",
+      "company": "ウイルコＨＤ",
+      "title": "2026年10月期 決算短信〔日本基準〕（連結）",
+      "time": "19:00",
+      "file_id": "081220261214596415",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214596415.zip",
+      "github_path": "XBRL/20261214/7831_ウイルコHD_2026年10月期 決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "6200",
+      "company": "インソース",
+      "title": "中間配当の導入並びに配当予想の修正に関するお知らせ",
+      "time": "18:00",
+      "file_id": "091220261214596390",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261214596390.zip",
+      "github_path": "XBRL/20261214/6200_インソース_中間配当の導入並びに配当予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "7793",
+      "company": "Ｇ－イメージマジック",
+      "title": "通期個別業績予想の修正および連結決算への移行に伴う連結業績予想の公表に関するお知らせ",
+      "time": "18:00",
+      "file_id": "091220261211595667",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261211595667.zip",
+      "github_path": "XBRL/20261214/7793_G－イメージマジック_通期個別業績予想の修正および連結決算への移行に伴う連結業績予想の公表に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "7793",
+      "company": "Ｇ－イメージマジック",
+      "title": "配当予想の修正（増配・記念配当）に関するお知らせ",
+      "time": "18:00",
+      "file_id": "091220261211595671",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261211595671.zip",
+      "github_path": "XBRL/20261214/7793_G－イメージマジック_配当予想の修正（増配・記念配当）に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "7095",
+      "company": "ＭａｃｂｅｅＰ",
+      "title": "2027年４月期第２四半期（中間期）決算短信〔ＩＦＲＳ〕(連結)",
+      "time": "17:00",
+      "file_id": "081220261214596190",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214596190.zip",
+      "github_path": "XBRL/20261214/7095_MacbeeP_2027年4月期第2四半期（中間期）決算短信〔IFRS〕(連結)__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "286A",
+      "company": "Ｇ－ユカリア",
+      "title": "業績予想の修正に関するお知らせ",
+      "time": "16:00",
+      "file_id": "091220261214595926",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261214595926.zip",
+      "github_path": "XBRL/20261214/286A_G－ユカリア_業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "2983",
+      "company": "Ｇ－アールプランナー",
+      "title": "2027年１月期第３四半期決算短信〔日本基準〕(連結)（公認会計士等による期中レビューの完了）",
+      "time": "16:00",
+      "file_id": "081220261210594872",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261210594872.zip",
+      "github_path": "XBRL/20261214/2983_G－アールプランナー_2027年1月期第3四半期決算短信〔日本基準〕(連結)（公認会計士等による期中レビューの完了）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3121",
+      "company": "マーチャント",
+      "title": "2026年10月期決算短信〔日本基準〕(連結)",
+      "time": "16:00",
+      "file_id": "081220261212595628",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261212595628.zip",
+      "github_path": "XBRL/20261214/3121_マーチャント_2026年10月期決算短信〔日本基準〕(連結)__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3441",
+      "company": "山王",
+      "title": "2027年７月期 第１四半期決算短信〔日本基準〕（連結）",
+      "time": "16:00",
+      "file_id": "081220261211595410",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261211595410.zip",
+      "github_path": "XBRL/20261214/3441_山王_2027年7月期 第1四半期決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3539",
+      "company": "ＪＭホールディングス",
+      "title": "2027年７月期 第１四半期決算短信〔日本基準〕（連結）",
+      "time": "16:00",
+      "file_id": "081220261214595810",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214595810.zip",
+      "github_path": "XBRL/20261214/3539_JMホールディングス_2027年7月期 第1四半期決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3931",
+      "company": "Ｇ－バリューゴルフ",
+      "title": "2027年１月期 第３四半期決算短信〔日本基準〕（連結）",
+      "time": "16:00",
+      "file_id": "081220261214596110",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214596110.zip",
+      "github_path": "XBRL/20261214/3931_G－バリューゴルフ_2027年1月期 第3四半期決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "500A",
+      "company": "ＴＯブックス",
+      "title": "2027年４月期第２四半期（中間期）決算短信〔日本基準〕（非連結）",
+      "time": "16:00",
+      "file_id": "081220261214596126",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214596126.zip",
+      "github_path": "XBRL/20261214/500A_TOブックス_2027年4月期第2四半期（中間期）決算短信〔日本基準〕（非連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "8917",
+      "company": "ファースト住建",
+      "title": "令和８年10月期 決算短信〔日本基準〕（連結）",
+      "time": "16:00",
+      "file_id": "081220261214596219",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214596219.zip",
+      "github_path": "XBRL/20261214/8917_ファースト住建_令和8年10月期 決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9235",
+      "company": "Ｇ－売れるネットＧ",
+      "title": "2027年７月期第１四半期決算短信 〔日本基準〕(連結)",
+      "time": "16:00",
+      "file_id": "081220261211595673",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261211595673.zip",
+      "github_path": "XBRL/20261214/9235_G－売れるネットG_2027年7月期第1四半期決算短信 〔日本基準〕(連結)__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3038",
+      "company": "神戸物産",
+      "title": "2026年10月期 決算短信〔日本基準〕（連結）",
+      "time": "15:51",
+      "file_id": "081220261211595128",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261211595128.zip",
+      "github_path": "XBRL/20261214/3038_神戸物産_2026年10月期 決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "7435",
+      "company": "ナ・デックス",
+      "title": "2027年４月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
+      "time": "15:40",
+      "file_id": "081220261016552017",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261016552017.zip",
+      "github_path": "XBRL/20261214/7435_ナ・デックス_2027年4月期 第2四半期（中間期）決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3974",
+      "company": "ＳＣＡＴ",
+      "title": "2026年10月期 決算短信〔日本基準〕（連結）",
+      "time": "15:35",
+      "file_id": "081220261210594685",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261210594685.zip",
+      "github_path": "XBRL/20261214/3974_SCAT_2026年10月期 決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "155A",
+      "company": "Ｇ－情報戦略",
+      "title": "2026年12月期 特別損失の計上及び通期業績予想の修正に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261203591484",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261203591484.zip",
+      "github_path": "XBRL/20261214/155A_G－情報戦略_2026年12月期 特別損失の計上及び通期業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "155A",
+      "company": "Ｇ－情報戦略",
+      "title": "2026年12月期 第３四半期決算短信〔日本基準〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261211595352",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261211595352.zip",
+      "github_path": "XBRL/20261214/155A_G－情報戦略_2026年12月期 第3四半期決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "1840",
+      "company": "土屋ＨＤ",
+      "title": "2026年10月期 決算短信〔日本基準〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261214595974",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214595974.zip",
+      "github_path": "XBRL/20261214/1840_土屋HD_2026年10月期 決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "2301",
+      "company": "学情",
+      "title": "2026年10月期 決算短信〔日本基準〕（非連結）",
+      "time": "15:30",
+      "file_id": "081220261209594129",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261209594129.zip",
+      "github_path": "XBRL/20261214/2301_学情_2026年10月期 決算短信〔日本基準〕（非連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "2978",
+      "company": "Ｇ－ツクルバ",
+      "title": "2027年７月期第１四半期決算短信〔日本基準〕(連結)",
+      "time": "15:30",
+      "file_id": "081220261214596082",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214596082.zip",
+      "github_path": "XBRL/20261214/2978_G－ツクルバ_2027年7月期第1四半期決算短信〔日本基準〕(連結)__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3134",
+      "company": "Ｈａｍｅｅ",
+      "title": "2027年４月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
+      "time": "15:30",
+      "file_id": "081220261214596047",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214596047.zip",
+      "github_path": "XBRL/20261214/3134_Hamee_2027年4月期第2四半期（中間期）決算短信〔日本基準〕(連結)__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3248",
+      "company": "アールエイジ",
+      "title": "2026年10月期 決算短信[日本基準]（連結）",
+      "time": "15:30",
+      "file_id": "081220261214595986",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214595986.zip",
+      "github_path": "XBRL/20261214/3248_アールエイジ_2026年10月期 決算短信[日本基準]（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3475",
+      "company": "グッドコムアセット",
+      "title": "2026年10月期 決算短信〔日本基準〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261214596077",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214596077.zip",
+      "github_path": "XBRL/20261214/3475_グッドコムアセット_2026年10月期 決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3804",
+      "company": "システム ディ",
+      "title": "2026年10月期 決算短信〔日本基準〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261211595487",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261211595487.zip",
+      "github_path": "XBRL/20261214/3804_システム ディ_2026年10月期 決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "4014",
+      "company": "Ｇ－カラダノート",
+      "title": "2027年７月期 第１四半期決算短信〔日本基準〕(連結)",
+      "time": "15:30",
+      "file_id": "081220261214595936",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214595936.zip",
+      "github_path": "XBRL/20261214/4014_G－カラダノート_2027年7月期 第1四半期決算短信〔日本基準〕(連結)__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "441A",
+      "company": "Ｇ－ＮＥ",
+      "title": "2027年４月期第２四半期（中間期）決算短信〔日本基準〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261214595874",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214595874.zip",
+      "github_path": "XBRL/20261214/441A_G－NE_2027年4月期第2四半期（中間期）決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "4446",
+      "company": "Ｌｉｎｋ－Ｕグループ",
+      "title": "2027年７月期 第１四半期決算短信〔ＩＦＲＳ〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261209593840",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261209593840.zip",
+      "github_path": "XBRL/20261214/4446_Link－Uグループ_2027年7月期 第1四半期決算短信〔IFRS〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "460A",
+      "company": "Ｇ－ＢＲＡＮＵ",
+      "title": "2026年10月期 決算短信〔日本基準〕（非連結）",
+      "time": "15:30",
+      "file_id": "081220261210594479",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261210594479.zip",
+      "github_path": "XBRL/20261214/460A_G－BRANU_2026年10月期 決算短信〔日本基準〕（非連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "4934",
+      "company": "Ｇ－Ｐアンチエイジ",
+      "title": "2027年７月期第１四半期決算短信[日本基準]（連結）",
+      "time": "15:30",
+      "file_id": "081220261214595942",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214595942.zip",
+      "github_path": "XBRL/20261214/4934_G－Pアンチエイジ_2027年7月期第1四半期決算短信[日本基準]（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "556A",
+      "company": "Ｇ－犬猫生活",
+      "title": "2027年４月期第２四半期（中間期）決算短信〔日本基準〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261207592787",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261207592787.zip",
+      "github_path": "XBRL/20261214/556A_G－犬猫生活_2027年4月期第2四半期（中間期）決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "5888",
+      "company": "Ｇ－ダイワサイクル",
+      "title": "2027年１月期 第３四半期決算短信〔日本基準〕（非連結）",
+      "time": "15:30",
+      "file_id": "081220261214595753",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214595753.zip",
+      "github_path": "XBRL/20261214/5888_G－ダイワサイクル_2027年1月期 第3四半期決算短信〔日本基準〕（非連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "6037",
+      "company": "楽待",
+      "title": "2027年７月期 第1四半期決算短信〔日本基準〕（非連結）",
+      "time": "15:30",
+      "file_id": "081220261126586359",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261126586359.zip",
+      "github_path": "XBRL/20261214/6037_楽待_2027年7月期 第1四半期決算短信〔日本基準〕（非連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "660A",
+      "company": "Ｇ－レセプショニスト",
+      "title": "2026年10月期 決算短信〔日本基準〕(非連結)",
+      "time": "15:30",
+      "file_id": "081220261214596033",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214596033.zip",
+      "github_path": "XBRL/20261214/660A_G－レセプショニスト_2026年10月期 決算短信〔日本基準〕(非連結)__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "7131",
+      "company": "のむら産業",
+      "title": "2026年10月期 決算短信[日本基準]（連結）",
+      "time": "15:30",
+      "file_id": "081220261214595941",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214595941.zip",
+      "github_path": "XBRL/20261214/7131_のむら産業_2026年10月期 決算短信[日本基準]（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "7614",
+      "company": "オーエムツー",
+      "title": "2027年１月期 第３四半期決算短信〔日本基準〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261214596076",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214596076.zip",
+      "github_path": "XBRL/20261214/7614_オーエムツー_2027年1月期 第3四半期決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9166",
+      "company": "Ｇ－ＧＥＮＤＡ",
+      "title": "2027年１月期 第３四半期決算短信〔日本基準〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261214596124",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214596124.zip",
+      "github_path": "XBRL/20261214/9166_G－GENDA_2027年1月期 第3四半期決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9240",
+      "company": "Ｇ－デリバリコンサル",
+      "title": "2027年７月期 第１四半期決算短信〔日本基準〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261214595801",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214595801.zip",
+      "github_path": "XBRL/20261214/9240_G－デリバリコンサル_2027年7月期 第1四半期決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9419",
+      "company": "ワイヤレスゲート",
+      "title": "2026年12月期期末配当予想の修正（復配）に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261211595124",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261211595124.zip",
+      "github_path": "XBRL/20261214/9419_ワイヤレスゲート_2026年12月期期末配当予想の修正（復配）に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3418",
+      "company": "Ｇ－バルニバービ",
+      "title": "2027年７月期 第１四半期決算短信〔日本基準〕（連結）",
+      "time": "15:00",
+      "file_id": "081220261214595798",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214595798.zip",
+      "github_path": "XBRL/20261214/3418_G－バルニバービ_2027年7月期 第1四半期決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "8079",
+      "company": "正栄食",
+      "title": "2026年10月期 決算短信〔日本基準〕（連結）",
+      "time": "15:00",
+      "file_id": "081220261211595324",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261211595324.zip",
+      "github_path": "XBRL/20261214/8079_正栄食_2026年10月期 決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3921",
+      "company": "ネオジャパン",
+      "title": "2027年１月期第３四半期決算短信〔日本基準〕(連結)",
+      "time": "12:00",
+      "file_id": "081220261211595070",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261211595070.zip",
+      "github_path": "XBRL/20261214/3921_ネオジャパン_2027年1月期第3四半期決算短信〔日本基準〕(連結)__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "7856",
+      "company": "萩原工業",
+      "title": "（訂正・数値データ訂正）「2026年10月期 決算短信〔日本基準〕（連結）」の一部訂正に関するお知らせ",
+      "time": "11:30",
+      "file_id": "081220261214595812",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214595812.zip",
+      "github_path": "XBRL/20261214/7856_萩原工業_（訂正・数値データ訂正）「2026年10月期 決算短信〔日本基準〕（連結）」の一部訂正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "1873",
+      "company": "日本ハウスＨＤ",
+      "title": "(訂正・数値データ訂正)「2027年４月期 第２四半期（中間期）決算短信[日本基準]（連結）」の一部訂正について",
+      "time": "09:00",
+      "file_id": "081220261214595738",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214595738.zip",
+      "github_path": "XBRL/20261214/1873_日本ハウスHD_(訂正・数値データ訂正)「2027年4月期 第2四半期（中間期）決算短信[日本基準]（連結）」の一部訂正について__XBRL.zip",
+      "status": "uploaded"
+    }
+  ]
+}
