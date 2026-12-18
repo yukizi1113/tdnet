@@ -1,0 +1,127 @@
+{
+  "date": "20261208",
+  "folder": "20261208",
+  "root": "XBRL/20261208/",
+  "items": [
+    {
+      "ticker": "4996",
+      "company": "クミアイ化",
+      "title": "通期連結業績予想の修正及び個別業績見込と前期実績値との差異に関するお知らせ",
+      "time": "18:00",
+      "file_id": "091220261208593255",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261208593255.zip",
+      "github_path": "XBRL/20261208/4996_クミアイ化_通期連結業績予想の修正及び個別業績見込と前期実績値との差異に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3653",
+      "company": "Ｇ－モルフォ",
+      "title": "通期連結業績予想の修正に関するお知らせ",
+      "time": "16:00",
+      "file_id": "091220261208593314",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261208593314.zip",
+      "github_path": "XBRL/20261208/3653_G－モルフォ_通期連結業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "1436",
+      "company": "Ｇ－グリーンエナジー",
+      "title": "2027年４月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
+      "time": "15:30",
+      "file_id": "081220261208593290",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261208593290.zip",
+      "github_path": "XBRL/20261208/1436_G－グリーンエナジー_2027年4月期第2四半期（中間期）決算短信〔日本基準〕(連結)__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "1840",
+      "company": "土屋ＨＤ",
+      "title": "通期業績予想の修正及び子会社株式の減損損失計上（個別）に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261208592905",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261208592905.zip",
+      "github_path": "XBRL/20261208/1840_土屋HD_通期業績予想の修正及び子会社株式の減損損失計上（個別）に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "2438",
+      "company": "Ｇ－アスカネット",
+      "title": "2027年４月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
+      "time": "15:30",
+      "file_id": "081220261207592839",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261207592839.zip",
+      "github_path": "XBRL/20261208/2438_G－アスカネット_2027年4月期第2四半期（中間期）決算短信〔日本基準〕(連結)__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3180",
+      "company": "ビューティガレージ",
+      "title": "2027年４月期 第２四半期（中間期）決算短信〔日本基準〕(連結)",
+      "time": "15:30",
+      "file_id": "081220261208593104",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261208593104.zip",
+      "github_path": "XBRL/20261208/3180_ビューティガレージ_2027年4月期 第2四半期（中間期）決算短信〔日本基準〕(連結)__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "4287",
+      "company": "ジャストプラ",
+      "title": "2027年１月期 第３四半期決算短信〔日本基準〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261208593046",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261208593046.zip",
+      "github_path": "XBRL/20261208/4287_ジャストプラ_2027年1月期 第3四半期決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "6387",
+      "company": "サムコ",
+      "title": "2027年７月期 第１四半期決算短信〔日本基準〕（非連結）",
+      "time": "15:30",
+      "file_id": "081220261208592967",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261208592967.zip",
+      "github_path": "XBRL/20261208/6387_サムコ_2027年7月期 第1四半期決算短信〔日本基準〕（非連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "7983",
+      "company": "ミロク",
+      "title": "2026年10月期通期連結業績予想の修正に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261207592692",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261207592692.zip",
+      "github_path": "XBRL/20261208/7983_ミロク_2026年10月期通期連結業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3071",
+      "company": "ストリーム",
+      "title": "2027年１月期第３四半期決算短信〔日本基準〕(連結)",
+      "time": "15:00",
+      "file_id": "081220261204592178",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261204592178.zip",
+      "github_path": "XBRL/20261208/3071_ストリーム_2027年1月期第3四半期決算短信〔日本基準〕(連結)__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "4238",
+      "company": "ミライアル",
+      "title": "2027年１月期 第３四半期決算短信〔日本基準〕（連結）",
+      "time": "14:30",
+      "file_id": "081220261208593109",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261208593109.zip",
+      "github_path": "XBRL/20261208/4238_ミライアル_2027年1月期 第3四半期決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9824",
+      "company": "泉州電業",
+      "title": "2026年10月期 決算短信〔日本基準〕（連結）",
+      "time": "14:00",
+      "file_id": "081220261208592995",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261208592995.zip",
+      "github_path": "XBRL/20261208/9824_泉州電業_2026年10月期 決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    }
+  ]
+}
