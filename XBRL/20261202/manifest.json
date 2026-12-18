@@ -1,0 +1,57 @@
+{
+  "date": "20261202",
+  "folder": "20261202",
+  "root": "XBRL/20261202/",
+  "items": [
+    {
+      "ticker": "4658",
+      "company": "日本空調",
+      "title": "投資有価証券売却益(特別利益)の計上見込み並びに通期業績予想及び配当予想の修正に関するお知らせ",
+      "time": "17:00",
+      "file_id": "091220261201589940",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261201589940.zip",
+      "github_path": "XBRL/20261202/4658_日本空調_投資有価証券売却益(特別利益)の計上見込み並びに通期業績予想及び配当予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "8783",
+      "company": "ａｂｃ",
+      "title": "特別利益の計上及び業績予想の修正に関するお知らせ",
+      "time": "16:00",
+      "file_id": "091220261202590649",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261202590649.zip",
+      "github_path": "XBRL/20261202/8783_abc_特別利益の計上及び業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9778",
+      "company": "昴",
+      "title": "株式分割、株式分割に伴う定款の一部変更、配当予想の修正および株主優待制度の変更に関するお知らせ",
+      "time": "16:00",
+      "file_id": "091220261201590223",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261201590223.zip",
+      "github_path": "XBRL/20261202/9778_昴_株式分割、株式分割に伴う定款の一部変更、配当予想の修正および株主優待制度の変更に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9823",
+      "company": "マミーマートＨＤ",
+      "title": "（訂正・数値データ訂正）「2026年９月期 決算短信〔日本基準〕（連結）」の一部訂正について",
+      "time": "14:00",
+      "file_id": "081220261202590592",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261202590592.zip",
+      "github_path": "XBRL/20261202/9823_マミーマートHD_（訂正・数値データ訂正）「2026年9月期 決算短信〔日本基準〕（連結）」の一部訂正について__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3672",
+      "company": "オルトプラスＨＤ",
+      "title": "（訂正）「2026年９月期決算短信〔日本基準〕（連結）」の一部訂正について",
+      "time": "11:30",
+      "file_id": "081220261202590400",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261202590400.zip",
+      "github_path": "XBRL/20261202/3672_オルトプラスHD_（訂正）「2026年9月期決算短信〔日本基準〕（連結）」の一部訂正について__XBRL.zip",
+      "status": "uploaded"
+    }
+  ]
+}
