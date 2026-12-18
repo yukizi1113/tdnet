@@ -1,0 +1,57 @@
+{
+  "date": "20261203",
+  "folder": "20261203",
+  "root": "XBRL/20261203/",
+  "items": [
+    {
+      "ticker": "9401",
+      "company": "ＴＢＳＨＤ",
+      "title": "投資有価証券の売却に伴う特別利益計上見込み並びに通期連結業績予想の修正及び配当予想の修正に関するお知らせ",
+      "time": "16:30",
+      "file_id": "091220261202590752",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261202590752.zip",
+      "github_path": "XBRL/20261203/9401_TBSHD_投資有価証券の売却に伴う特別利益計上見込み並びに通期連結業績予想の修正及び配当予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "8783",
+      "company": "ａｂｃ",
+      "title": "特別利益の計上及び業績予想の修正に関するお知らせ",
+      "time": "16:00",
+      "file_id": "091220261203591445",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261203591445.zip",
+      "github_path": "XBRL/20261203/8783_abc_特別利益の計上及び業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "4750",
+      "company": "ダイサン",
+      "title": "2027年４月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261203591083",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261203591083.zip",
+      "github_path": "XBRL/20261203/4750_ダイサン_2027年4月期 第2四半期（中間期）決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "6654",
+      "company": "不二電機工業",
+      "title": "2027年1月期第3四半期決算短信[日本基準](非連結)",
+      "time": "15:30",
+      "file_id": "081220261124585296",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261124585296.zip",
+      "github_path": "XBRL/20261203/6654_不二電機工業_2027年1月期第3四半期決算短信[日本基準](非連結)__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "8057",
+      "company": "内田洋行",
+      "title": "2027年７月期 第１四半期決算短信〔日本基準〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261203591159",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261203591159.zip",
+      "github_path": "XBRL/20261203/8057_内田洋行_2027年7月期 第1四半期決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    }
+  ]
+}
