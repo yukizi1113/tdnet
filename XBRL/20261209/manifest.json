@@ -1,0 +1,137 @@
+{
+  "date": "20261209",
+  "folder": "20261209",
+  "root": "XBRL/20261209/",
+  "items": [
+    {
+      "ticker": "4387",
+      "company": "Ｇ－ＺＵＵ",
+      "title": "業績予想の修正に関するお知らせ",
+      "time": "16:45",
+      "file_id": "091220261209593920",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261209593920.zip",
+      "github_path": "XBRL/20261209/4387_G－ZUU_業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "2751",
+      "company": "テンポスＨＤ",
+      "title": "2027年４月期第２四半期（中間期）決算短信〔日本基準〕(連結)",
+      "time": "16:00",
+      "file_id": "081220261209593693",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261209593693.zip",
+      "github_path": "XBRL/20261209/2751_テンポスHD_2027年4月期第2四半期（中間期）決算短信〔日本基準〕(連結)__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "5132",
+      "company": "Ｇ－ｐｌｕｓｚｅｒｏ",
+      "title": "2026年10月期決算短信〔日本基準〕(非連結)",
+      "time": "16:00",
+      "file_id": "081220261209593770",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261209593770.zip",
+      "github_path": "XBRL/20261209/5132_G－pluszero_2026年10月期決算短信〔日本基準〕(非連結)__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "7678",
+      "company": "あさくま",
+      "title": "2027年１月期 第３四半期決算［日本基準］(非連結）",
+      "time": "16:00",
+      "file_id": "081220261208593430",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261208593430.zip",
+      "github_path": "XBRL/20261209/7678_あさくま_2027年1月期 第3四半期決算［日本基準］(非連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "2217",
+      "company": "モロゾフ",
+      "title": "2027年１月期 第３四半期決算短信〔日本基準〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261208593398",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261208593398.zip",
+      "github_path": "XBRL/20261209/2217_モロゾフ_2027年1月期 第3四半期決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "4599",
+      "company": "Ｇ－ステムリム",
+      "title": "2027年７月期 第１四半期決算短信〔日本基準〕（非連結）",
+      "time": "15:30",
+      "file_id": "081220261209593798",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261209593798.zip",
+      "github_path": "XBRL/20261209/4599_G－ステムリム_2027年7月期 第1四半期決算短信〔日本基準〕（非連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "5032",
+      "company": "ＡＮＹＣＯＬＯＲ",
+      "title": "2027年４月期 第２四半期（中間期）決算短信〔日本基準〕（非連結）",
+      "time": "15:30",
+      "file_id": "081220261209593705",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261209593705.zip",
+      "github_path": "XBRL/20261209/5032_ANYCOLOR_2027年4月期 第2四半期（中間期）決算短信〔日本基準〕（非連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "7064",
+      "company": "ハウテレビジョン",
+      "title": "2027年1月期 第3四半期決算短信〔日本基準〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261208593201",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261208593201.zip",
+      "github_path": "XBRL/20261209/7064_ハウテレビジョン_2027年1月期 第3四半期決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "7804",
+      "company": "ビーアンドピー",
+      "title": "2026年10月期 決算短信〔日本基準〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261208593503",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261208593503.zip",
+      "github_path": "XBRL/20261209/7804_ビーアンドピー_2026年10月期 決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "7936",
+      "company": "アシックス",
+      "title": "2026年12月期期末配当予想の修正（増配）及び自己株式消却に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261208592969",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261208592969.zip",
+      "github_path": "XBRL/20261209/7936_アシックス_2026年12月期期末配当予想の修正（増配）及び自己株式消却に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3323",
+      "company": "レカム",
+      "title": "（訂正・数値データ訂正）配当原資の変更に関するお知らせ及び 「2026年９月期 決算短信〔ＩＦＲＳ〕(連結)」の一部訂正に関するお知らせ",
+      "time": "13:30",
+      "file_id": "081220261209593793",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261209593793.zip",
+      "github_path": "XBRL/20261209/3323_レカム_（訂正・数値データ訂正）配当原資の変更に関するお知らせ及び 「2026年9月期 決算短信〔IFRS〕(連結)」の一部訂正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "4238",
+      "company": "ミライアル",
+      "title": "2027年１月期連結通期 配当予想に関するお知らせ",
+      "time": "12:00",
+      "file_id": "091220261209593595",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261209593595.zip",
+      "github_path": "XBRL/20261209/4238_ミライアル_2027年1月期連結通期 配当予想に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3948",
+      "company": "光ビジネス",
+      "title": "2026年12月期通期業績予想の修正に関するお知らせ",
+      "time": "10:00",
+      "file_id": "091220261209593537",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261209593537.zip",
+      "github_path": "XBRL/20261209/3948_光ビジネス_2026年12月期通期業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    }
+  ]
+}
