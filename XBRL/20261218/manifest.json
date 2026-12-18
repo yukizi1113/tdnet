@@ -4,6 +4,146 @@
   "root": "XBRL/20261218/",
   "items": [
     {
+      "ticker": "1435",
+      "company": "ｒｏｂｏｔ ｈｏｍｅ",
+      "title": "配当予想の修正（増配）のお知らせ",
+      "time": "17:00",
+      "file_id": "091220261216598023",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261216598023.zip",
+      "github_path": "XBRL/20261218/1435_robot home_配当予想の修正（増配）のお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "146A",
+      "company": "コロンビア・ワークス",
+      "title": "期末配当予想の修正（増配）及び配当方針の変更に関するお知らせ",
+      "time": "16:00",
+      "file_id": "091220261218599109",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261218599109.zip",
+      "github_path": "XBRL/20261218/146A_コロンビア・ワークス_期末配当予想の修正（増配）及び配当方針の変更に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "2993",
+      "company": "長栄",
+      "title": "業績予想及び配当予想の修正に関するお知らせ",
+      "time": "15:31",
+      "file_id": "091220261215597198",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261215597198.zip",
+      "github_path": "XBRL/20261218/2993_長栄_業績予想及び配当予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "2315",
+      "company": "ＣＡＩＣＡ Ｄ",
+      "title": "2026年10月期決算短信〔日本基準〕(連結)",
+      "time": "15:30",
+      "file_id": "081220261217598789",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261217598789.zip",
+      "github_path": "XBRL/20261218/2315_CAICA D_2026年10月期決算短信〔日本基準〕(連結)__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "2975",
+      "company": "スター・マイカＨＤ",
+      "title": "通期連結業績予想の修正に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261218599144",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261218599144.zip",
+      "github_path": "XBRL/20261218/2975_スター・マイカHD_通期連結業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3160",
+      "company": "大光",
+      "title": "業績予想の修正に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261216597917",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261216597917.zip",
+      "github_path": "XBRL/20261218/3160_大光_業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3976",
+      "company": "Ｇ－シャノン",
+      "title": "2026年12月期 配当予想の修正（普通配当の実施）に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261217598860",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261217598860.zip",
+      "github_path": "XBRL/20261218/3976_G－シャノン_2026年12月期 配当予想の修正（普通配当の実施）に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "6030",
+      "company": "Ｇ－アドベンチャー",
+      "title": "配当予想の修正（増配）に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261216597938",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261216597938.zip",
+      "github_path": "XBRL/20261218/6030_G－アドベンチャー_配当予想の修正（増配）に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9419",
+      "company": "ワイヤレスゲート",
+      "title": "（訂正・数値データの訂正）2026年12月期 第2四半期（中間期）決算短信〔日本基準〕（連結）の一部訂正に関するお知らせ",
+      "time": "15:30",
+      "file_id": "081220261217598669",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261217598669.zip",
+      "github_path": "XBRL/20261218/9419_ワイヤレスゲート_（訂正・数値データの訂正）2026年12月期 第2四半期（中間期）決算短信〔日本基準〕（連結）の一部訂正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9419",
+      "company": "ワイヤレスゲート",
+      "title": "（訂正・数値データの訂正）2026年12月期 第3四半期決算短信〔日本基準〕（連結）の一部訂正に関するお知らせ",
+      "time": "15:30",
+      "file_id": "081220261217598713",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261217598713.zip",
+      "github_path": "XBRL/20261218/9419_ワイヤレスゲート_（訂正・数値データの訂正）2026年12月期 第3四半期決算短信〔日本基準〕（連結）の一部訂正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9558",
+      "company": "Ｇ－ジャパニアス",
+      "title": "業績予想の修正に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261218599110",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261218599110.zip",
+      "github_path": "XBRL/20261218/9558_G－ジャパニアス_業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9713",
+      "company": "ロイヤルホテル",
+      "title": "営業外収益の計上及び連結業績予想の修正に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261127587899",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261127587899.zip",
+      "github_path": "XBRL/20261218/9713_ロイヤルホテル_営業外収益の計上及び連結業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "4482",
+      "company": "Ｇ－ウィルズ",
+      "title": "通期業績予想の修正（上方修正）、及び期末配当予想の修正（増配）に関するお知らせ",
+      "time": "15:00",
+      "file_id": "091220261217598786",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261217598786.zip",
+      "github_path": "XBRL/20261218/4482_G－ウィルズ_通期業績予想の修正（上方修正）、及び期末配当予想の修正（増配）に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9535",
+      "company": "広島ガス",
+      "title": "営業外収益等の計上および業績予想の修正に関するお知らせ",
+      "time": "15:00",
+      "file_id": "091220261124585163",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261124585163.zip",
+      "github_path": "XBRL/20261218/9535_広島ガス_営業外収益等の計上および業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
       "ticker": "9982",
       "company": "タキヒヨー",
       "title": "業績予想の修正に関するお知らせ",
