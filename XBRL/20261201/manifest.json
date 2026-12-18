@@ -1,0 +1,107 @@
+{
+  "date": "20261201",
+  "folder": "20261201",
+  "root": "XBRL/20261201/",
+  "items": [
+    {
+      "ticker": "3691",
+      "company": "Ｇ－デジタルプラス",
+      "title": "（訂正・数値データ訂正）「2026年９月期 決算短信〔ＩＦＲＳ〕(連結)」及び「2026年９月期 決算説明資料」の一部訂正について",
+      "time": "18:00",
+      "file_id": "081220261201590231",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261201590231.zip",
+      "github_path": "XBRL/20261201/3691_G－デジタルプラス_（訂正・数値データ訂正）「2026年9月期 決算短信〔IFRS〕(連結)」及び「2026年9月期 決算説明資料」の一部訂正について__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "7360",
+      "company": "Ｇ－オンデック",
+      "title": "業績予想の修正に関するお知らせ",
+      "time": "17:00",
+      "file_id": "091220261130589262",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261130589262.zip",
+      "github_path": "XBRL/20261201/7360_G－オンデック_業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "2207",
+      "company": "ｍｅｉｔｏ",
+      "title": "特別利益の計上および業績予想の修正に関するお知らせ",
+      "time": "16:00",
+      "file_id": "091220261201589867",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261201589867.zip",
+      "github_path": "XBRL/20261201/2207_meito_特別利益の計上および業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "141A",
+      "company": "Ｇ－トライアル",
+      "title": "子会社（孫会社）株式の譲渡完了、特別利益の計上並びに連結業績予想及び配当予想の修正（増配）に関するお知らせ",
+      "time": "15:45",
+      "file_id": "091220261130589263",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261130589263.zip",
+      "github_path": "XBRL/20261201/141A_G－トライアル_子会社（孫会社）株式の譲渡完了、特別利益の計上並びに連結業績予想及び配当予想の修正（増配）に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "2593",
+      "company": "伊藤園",
+      "title": "2027年４月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261130589185",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261130589185.zip",
+      "github_path": "XBRL/20261201/2593_伊藤園_2027年4月期 第2四半期（中間期）決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "2593",
+      "company": "伊藤園",
+      "title": "業績予想（連結・個別）及び期末配当予想の修正に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261201590030",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261201590030.zip",
+      "github_path": "XBRL/20261201/2593_伊藤園_業績予想（連結・個別）及び期末配当予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3475",
+      "company": "グッドコムアセット",
+      "title": "連結業績予想の修正及び配当予想の据え置きに関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261201589666",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261201589666.zip",
+      "github_path": "XBRL/20261201/3475_グッドコムアセット_連結業績予想の修正及び配当予想の据え置きに関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "5588",
+      "company": "Ｇ－ファーストＡ",
+      "title": "業績予想の修正に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261130588968",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261130588968.zip",
+      "github_path": "XBRL/20261201/5588_G－ファーストA_業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "7380",
+      "company": "十六ＦＧ",
+      "title": "業績予想の修正及び配当予想の修正（増配）に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261201589455",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261201589455.zip",
+      "github_path": "XBRL/20261201/7380_十六FG_業績予想の修正及び配当予想の修正（増配）に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3261",
+      "company": "Ｇ－グラン",
+      "title": "2026年12月期連結業績予想の修正に関するお知らせ",
+      "time": "11:30",
+      "file_id": "091220261127587468",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261127587468.zip",
+      "github_path": "XBRL/20261201/3261_G－グラン_2026年12月期連結業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    }
+  ]
+}
