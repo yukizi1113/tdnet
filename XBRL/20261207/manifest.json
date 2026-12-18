@@ -1,0 +1,87 @@
+{
+  "date": "20261207",
+  "folder": "20261207",
+  "root": "XBRL/20261207/",
+  "items": [
+    {
+      "ticker": "1950",
+      "company": "日本電設",
+      "title": "株式分割、株式分割に伴う定款の一部変更、 配当予想の修正及び株主優待制度の新設に関するお知らせ",
+      "time": "18:00",
+      "file_id": "091220261201590019",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261201590019.zip",
+      "github_path": "XBRL/20261207/1950_日本電設_株式分割、株式分割に伴う定款の一部変更、 配当予想の修正及び株主優待制度の新設に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3848",
+      "company": "データアプリ",
+      "title": "業績予想の修正に関するお知らせ",
+      "time": "17:45",
+      "file_id": "091220261204592077",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261204592077.zip",
+      "github_path": "XBRL/20261207/3848_データアプリ_業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "4071",
+      "company": "プラスアルファ",
+      "title": "2027年9月期連結業績予想の修正および 配当予想の修正（特別配当）に関するお知らせ",
+      "time": "16:00",
+      "file_id": "091220261203591595",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261203591595.zip",
+      "github_path": "XBRL/20261207/4071_プラスアルファ_2027年9月期連結業績予想の修正および 配当予想の修正（特別配当）に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3854",
+      "company": "アイル",
+      "title": "2027年７月期 第１四半期決算短信〔日本基準〕（連結）",
+      "time": "15:40",
+      "file_id": "081220261204592151",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261204592151.zip",
+      "github_path": "XBRL/20261207/3854_アイル_2027年7月期 第1四半期決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "5971",
+      "company": "共和工業",
+      "title": "2027年４月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
+      "time": "15:40",
+      "file_id": "081220261204592029",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261204592029.zip",
+      "github_path": "XBRL/20261207/5971_共和工業_2027年4月期 第2四半期（中間期）決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3371",
+      "company": "ソフトクリエＨＤ",
+      "title": "配当方針の変更（累進配当の導入）及び配当予想の修正（増配）に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261201589682",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261201589682.zip",
+      "github_path": "XBRL/20261207/3371_ソフトクリエHD_配当方針の変更（累進配当の導入）及び配当予想の修正（増配）に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9428",
+      "company": "クロップス",
+      "title": "通期業績予想の修正に関するお知らせ",
+      "time": "15:00",
+      "file_id": "091220261203591158",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261203591158.zip",
+      "github_path": "XBRL/20261207/9428_クロップス_通期業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "7856",
+      "company": "萩原工業",
+      "title": "2026年10月期 決算短信〔日本基準〕（連結）",
+      "time": "12:40",
+      "file_id": "081220261207592556",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261207592556.zip",
+      "github_path": "XBRL/20261207/7856_萩原工業_2026年10月期 決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    }
+  ]
+}
