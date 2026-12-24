@@ -1,0 +1,77 @@
+{
+  "date": "20261221",
+  "folder": "20261221",
+  "root": "XBRL/20261221/",
+  "items": [
+    {
+      "ticker": "410A",
+      "company": "Ｇ－ＧＭＯコマース",
+      "title": "業績予想および配当予想の修正（上方修正・増配）に関するお知らせ",
+      "time": "15:31",
+      "file_id": "091220261221599853",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261221599853.zip",
+      "github_path": "XBRL/20261221/410A_G－GMOコマース_業績予想および配当予想の修正（上方修正・増配）に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "2874",
+      "company": "ヨコレイ",
+      "title": "（訂正・数値データ訂正）「2026年９月期」決算短信〔日本基準〕（連結）」の一部訂正について",
+      "time": "15:30",
+      "file_id": "081220261214595990",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261214595990.zip",
+      "github_path": "XBRL/20261221/2874_ヨコレイ_（訂正・数値データ訂正）「2026年9月期」決算短信〔日本基準〕（連結）」の一部訂正について__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3160",
+      "company": "大光",
+      "title": "2027年5月期 第2四半期（中間期）決算短信〔日本基準〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261217598706",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261217598706.zip",
+      "github_path": "XBRL/20261221/3160_大光_2027年5月期 第2四半期（中間期）決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3758",
+      "company": "アエリア",
+      "title": "2026年12月期 期末配当予想の修正に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261221599991",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261221599991.zip",
+      "github_path": "XBRL/20261221/3758_アエリア_2026年12月期 期末配当予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3796",
+      "company": "いい生活",
+      "title": "配当予想の修正（増配）に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261221599794",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261221599794.zip",
+      "github_path": "XBRL/20261221/3796_いい生活_配当予想の修正（増配）に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "7965",
+      "company": "象印マホービン",
+      "title": "業績予想の修正に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261217598740",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261217598740.zip",
+      "github_path": "XBRL/20261221/7965_象印マホービン_業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "3143",
+      "company": "オーウイル",
+      "title": "業績予想の修正に関するお知らせ",
+      "time": "15:00",
+      "file_id": "091220261218599631",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261218599631.zip",
+      "github_path": "XBRL/20261221/3143_オーウイル_業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    }
+  ]
+}
