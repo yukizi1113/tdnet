@@ -1,0 +1,177 @@
+{
+  "date": "20261223",
+  "folder": "20261223",
+  "root": "XBRL/20261223/",
+  "items": [
+    {
+      "ticker": "6191",
+      "company": "エアトリ",
+      "title": "(訂正・数値データ訂正)「2026年9月期 決算短信〔IFRS〕（連結）」の一部訂正について",
+      "time": "17:45",
+      "file_id": "081220261223501913",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261223501913.zip",
+      "github_path": "XBRL/20261223/6191_エアトリ_(訂正・数値データ訂正)「2026年9月期 決算短信〔IFRS〕（連結）」の一部訂正について__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "6573",
+      "company": "Ｇ－ＣＲＡＶＩＡ",
+      "title": "(訂正・数値データ訂正)「2026年12月期 第３四半期決算短信〔日本基準〕(連結)」 の一部訂正に関するお知らせ",
+      "time": "17:30",
+      "file_id": "081220261217598865",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261217598865.zip",
+      "github_path": "XBRL/20261223/6573_G－CRAVIA_(訂正・数値データ訂正)「2026年12月期 第3四半期決算短信〔日本基準〕(連結)」 の一部訂正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "338A",
+      "company": "Ｇ－Ｚｅｎｍｕ",
+      "title": "2026年12月期通期業績予想の修正及び役員報酬の減額に関するお知らせ",
+      "time": "16:30",
+      "file_id": "091220261216597778",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261216597778.zip",
+      "github_path": "XBRL/20261223/338A_G－Zenmu_2026年12月期通期業績予想の修正及び役員報酬の減額に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "219A",
+      "company": "Ｇ－ハートシード",
+      "title": "2026年12月期通期業績予想の修正に関するお知らせ",
+      "time": "16:00",
+      "file_id": "091220261223501192",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261223501192.zip",
+      "github_path": "XBRL/20261223/219A_G－ハートシード_2026年12月期通期業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "2354",
+      "company": "ＹＥ ＤＩＧＩＴＡＬ",
+      "title": "2027年２月期 第３四半期決算短信〔日本基準〕(連結)",
+      "time": "16:00",
+      "file_id": "081220261222501082",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261222501082.zip",
+      "github_path": "XBRL/20261223/2354_YE DIGITAL_2027年2月期 第3四半期決算短信〔日本基準〕(連結)__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "6193",
+      "company": "Ｇ－バーチャレクス",
+      "title": "上場10周年記念配当の実施に伴う配当予想の修正に関するお知らせ",
+      "time": "16:00",
+      "file_id": "091220261223501323",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261223501323.zip",
+      "github_path": "XBRL/20261223/6193_G－バーチャレクス_上場10周年記念配当の実施に伴う配当予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "7624",
+      "company": "ＮａＩＴＯ",
+      "title": "令和9年2月期 第3四半期決算短信〔日本基準〕（連結）",
+      "time": "16:00",
+      "file_id": "081220261217598693",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261217598693.zip",
+      "github_path": "XBRL/20261223/7624_NaITO_令和9年2月期 第3四半期決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9976",
+      "company": "セキチュー",
+      "title": "2027年２月期第３四半期決算短信〔日本基準〕(非連結)",
+      "time": "16:00",
+      "file_id": "081220261223501177",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261223501177.zip",
+      "github_path": "XBRL/20261223/9976_セキチュー_2027年2月期第3四半期決算短信〔日本基準〕(非連結)__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "2138",
+      "company": "クルーズ",
+      "title": "特別利益の計上及び通期業績予想の修正に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261223501263",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261223501263.zip",
+      "github_path": "XBRL/20261223/2138_クルーズ_特別利益の計上及び通期業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "2342",
+      "company": "トランスジェニックＧ",
+      "title": "特別利益（固定資産売却益）の計上、連結業績予想の修正及び個別業績における前期実績値との差異見込みに関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261221500087",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261221500087.zip",
+      "github_path": "XBRL/20261223/2342_トランスジェニックG_特別利益（固定資産売却益）の計上、連結業績予想の修正及び個別業績における前期実績値との差異見込みに関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "2485",
+      "company": "ティア",
+      "title": "（訂正・数値データ訂正）「2026年９月期 決算短信〔日本基準〕（連結）」の一部訂正について",
+      "time": "15:30",
+      "file_id": "081220261222500585",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261222500585.zip",
+      "github_path": "XBRL/20261223/2485_ティア_（訂正・数値データ訂正）「2026年9月期 決算短信〔日本基準〕（連結）」の一部訂正について__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "253A",
+      "company": "ＥＴＳグループ",
+      "title": "（訂正・数値データ訂正）「2026年９月期 決算短信〔日本基準〕（連結）」の一部訂正について",
+      "time": "15:30",
+      "file_id": "081220261222500860",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261222500860.zip",
+      "github_path": "XBRL/20261223/253A_ETSグループ_（訂正・数値データ訂正）「2026年9月期 決算短信〔日本基準〕（連結）」の一部訂正について__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "658A",
+      "company": "Ｇ－ｅｓｔｉｅ",
+      "title": "通期連結業績予想の修正（上方修正）及び繰延税金資産の計上に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261223501466",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261223501466.zip",
+      "github_path": "XBRL/20261223/658A_G－estie_通期連結業績予想の修正（上方修正）及び繰延税金資産の計上に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "8892",
+      "company": "エスコン",
+      "title": "通期連結業績予想の修正（上方修正）に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261223501309",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261223501309.zip",
+      "github_path": "XBRL/20261223/8892_エスコン_通期連結業績予想の修正（上方修正）に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9444",
+      "company": "トーシンＨＤ",
+      "title": "2026年11月20日 第２四半期（中間期）決算短信〔日本基準〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261216597400",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261216597400.zip",
+      "github_path": "XBRL/20261223/9444_トーシンHD_2026年11月20日 第2四半期（中間期）決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "4996",
+      "company": "クミアイ化",
+      "title": "営業外収益（持分法による投資利益）の計上及び （訂正・数値データ訂正）「2026 年10 月期 決算短信〔日本基準〕（連結）」の一部訂正 に関するお知らせ",
+      "time": "15:00",
+      "file_id": "081220261222500566",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261222500566.zip",
+      "github_path": "XBRL/20261223/4996_クミアイ化_営業外収益（持分法による投資利益）の計上及び （訂正・数値データ訂正）「2026 年10 月期 決算短信〔日本基準〕（連結）」の一部訂正 に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "5444",
+      "company": "大和工",
+      "title": "(訂正・数値データ訂正)「2026年３月期 決算短信〔日本基準〕（連結）」の一部訂正に関するお知らせ",
+      "time": "09:00",
+      "file_id": "081220261222501092",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261222501092.zip",
+      "github_path": "XBRL/20261223/5444_大和工_(訂正・数値データ訂正)「2026年3月期 決算短信〔日本基準〕（連結）」の一部訂正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    }
+  ]
+}
