@@ -1,0 +1,147 @@
+{
+  "date": "20261224",
+  "folder": "20261224",
+  "root": "XBRL/20261224/",
+  "items": [
+    {
+      "ticker": "5618",
+      "company": "Ｇ－ナイル",
+      "title": "通期連結業績予想の修正に関するお知らせ",
+      "time": "17:00",
+      "file_id": "091220261222500410",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261222500410.zip",
+      "github_path": "XBRL/20261224/5618_G－ナイル_通期連結業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "5449",
+      "company": "大阪製鉄",
+      "title": "2027年３月期期末配当予想の修正に関するお知らせ",
+      "time": "16:30",
+      "file_id": "091220261223501527",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261223501527.zip",
+      "github_path": "XBRL/20261224/5449_大阪製鉄_2027年3月期期末配当予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9903",
+      "company": "カンセキ",
+      "title": "特別損失（減損損失）の計上及び通期業績予想の修正 に関するお知らせ",
+      "time": "16:10",
+      "file_id": "091220261223501349",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261223501349.zip",
+      "github_path": "XBRL/20261224/9903_カンセキ_特別損失（減損損失）の計上及び通期業績予想の修正 に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9565",
+      "company": "Ｇ－ＧＬＯＥ",
+      "title": "通期連結業績予想の修正に関するお知らせ",
+      "time": "16:00",
+      "file_id": "091220261224502747",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261224502747.zip",
+      "github_path": "XBRL/20261224/9565_G－GLOE_通期連結業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "4465",
+      "company": "ニイタカ",
+      "title": "2027年５月期第２四半期（中間期）決算短信〔日本基準〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261224502674",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261224502674.zip",
+      "github_path": "XBRL/20261224/4465_ニイタカ_2027年5月期第2四半期（中間期）決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "4937",
+      "company": "Ｇ－Ｗａｑｏｏ",
+      "title": "(訂正・数値データ訂正)2026年9月期 決算短信〔日本基準〕(連結)の一部訂正について",
+      "time": "15:30",
+      "file_id": "081220261224502692",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261224502692.zip",
+      "github_path": "XBRL/20261224/4937_G－Waqoo_(訂正・数値データ訂正)2026年9月期 決算短信〔日本基準〕(連結)の一部訂正について__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "6029",
+      "company": "アトラＧ",
+      "title": "業績予想の修正及び特別利益の計上に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261224502750",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261224502750.zip",
+      "github_path": "XBRL/20261224/6029_アトラG_業績予想の修正及び特別利益の計上に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "7068",
+      "company": "Ｇ－ＦフォースＧ",
+      "title": "2027年５月期 第２四半期（中間期）決算短信〔日本基準〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261224502669",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261224502669.zip",
+      "github_path": "XBRL/20261224/7068_G－FフォースG_2027年5月期 第2四半期（中間期）決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "8227",
+      "company": "しまむら",
+      "title": "2027年２月期 第３四半期決算短信〔日本基準〕（連結）",
+      "time": "15:30",
+      "file_id": "081220261223501524",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261223501524.zip",
+      "github_path": "XBRL/20261224/8227_しまむら_2027年2月期 第3四半期決算短信〔日本基準〕（連結）__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "8276",
+      "company": "平和堂",
+      "title": "2027年2月期第3四半期決算短信〔日本基準〕(連結)",
+      "time": "15:30",
+      "file_id": "081220261223501820",
+      "source_url": "https://www.release.tdnet.info/inbs/081220261223501820.zip",
+      "github_path": "XBRL/20261224/8276_平和堂_2027年2月期第3四半期決算短信〔日本基準〕(連結)__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "8276",
+      "company": "平和堂",
+      "title": "通期業績予想の修正に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261223501845",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261223501845.zip",
+      "github_path": "XBRL/20261224/8276_平和堂_通期業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9219",
+      "company": "Ｇ－ギックス",
+      "title": "剰余金の配当（中間配当無配）及び期末配当予想の修正に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261209594017",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261209594017.zip",
+      "github_path": "XBRL/20261224/9219_G－ギックス_剰余金の配当（中間配当無配）及び期末配当予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "9885",
+      "company": "シャルレ",
+      "title": "業績予想の修正に関するお知らせ",
+      "time": "15:30",
+      "file_id": "091220261222501044",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261222501044.zip",
+      "github_path": "XBRL/20261224/9885_シャルレ_業績予想の修正に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    },
+    {
+      "ticker": "4388",
+      "company": "エーアイ",
+      "title": "通期連結業績予想の修正及び特別損失の計上（のれんの減損損失）並びに関係会社株式の減損処理による特別損失（個別決算）の計上に関するお知らせ",
+      "time": "10:00",
+      "file_id": "091220261223501961",
+      "source_url": "https://www.release.tdnet.info/inbs/091220261223501961.zip",
+      "github_path": "XBRL/20261224/4388_エーアイ_通期連結業績予想の修正及び特別損失の計上（のれんの減損損失）並びに関係会社株式の減損処理による特別損失（個別決算）の計上に関するお知らせ__XBRL.zip",
+      "status": "uploaded"
+    }
+  ]
+}
